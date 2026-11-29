@@ -12,7 +12,7 @@
     <div class="pagina">
         <div class="pag_foto">
             <div class="foto">
-                <img src="imagens_site/Nubank_logo.png" alt="Nubank Logo">
+                <img id="fotonubank" src="imagens_site/Nubank_logo.png" alt="Nubank Logo">
             </div>
         </div>
         <div class="botoes">
