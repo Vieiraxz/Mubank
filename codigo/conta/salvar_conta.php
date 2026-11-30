@@ -1,6 +1,6 @@
 <?php
-
-require_once ("conexao.php");
+require_once "verifica_sessao.php";
+require_once ("../conexao.php");
 
 $nome = $_POST['nome'];
 $numero_conta = $_POST['numero_conta'];
@@ -8,7 +8,6 @@ $agencia = $_POST['agencia'];
 $saldo = $_POST['saldo'];
 
 
-session_start();
 $idusuario = $_SESSION['idusuario'];
 
 $sql = "INSERT INTO conta (nome, numero_conta, agencia, saldo, idusuario) VALUES (?, ?, ?, ?, ?)";
@@ -34,5 +33,5 @@ foreach ($interesses as $interesse) {
     mysqli_stmt_execute($comando_interesse);
 }
 
-header("Location: principal.php");
+header("Location: ../principal.php");
 ?>

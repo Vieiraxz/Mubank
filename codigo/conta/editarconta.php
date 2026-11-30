@@ -1,0 +1,59 @@
+<?php
+require_once "verifica_sessao.php";
+require_once("../conexao.php");
+?>
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Editar Conta</title>
+</head>
+
+<body>
+    <h1>Edite os dados da sua conta bancaria</h1>
+    <?php
+
+    if (!isset($_SESSION['idconta'])) {
+        echo "<h2>Selecione ou crie uma conta na página principal!</h2>";
+        echo "<a href='../principal.php'>Voltar</a>";
+    } else {
+
+        if ($_SESSION['idconta'] == 0) {
+            echo "<h2>Selecione ou crie uma conta na página principal!</h2>";
+            echo "<a href='../principal.php'>Voltar</a>";
+        } else {
+    ?>
+            <form action="atualizarconta.php" method="POST">
+
+                <?php
+                require_once '../conexao.php';
+                $idconta = $_SESSION['idconta'];
+
+                $sql = "SELECT * FROM conta WHERE idconta = ?";
+                $comando = mysqli_prepare($conexao, $sql);
+                mysqli_stmt_bind_param($comando, "i", $idconta);
+                mysqli_stmt_execute($comando);
+                $resultado = mysqli_stmt_get_result($comando);
+
+
+                while ($linha = mysqli_fetch_array($resultado)) {
+                    $nome = $linha['nome'];
+                ?>
+
+
+                    Nome: <input type="text" name="nome" value="<?php echo $nome; ?>"><br><br>
+                    <input type="submit" value="Atualizar">
+        <?php
+                }
+            }
+        }
+        ?>
+
+            </form>
+
+</body>
+
+</html>

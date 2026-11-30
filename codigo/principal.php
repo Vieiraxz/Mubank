@@ -97,7 +97,7 @@ require_once "conexao.php";
                         ?>
             </h3> <br><br>
 
-            <a class="botao2" href="form_conta.php">Criar Conta</a>
+            <a class="botao2" href="conta/form_conta.php">Criar Conta</a>
             <?php
             echo "<a class='botao2' href='fazer_transfer.php?id=" . $idconta . "'>Fazer Pagamento</a>";
             ?>
@@ -107,6 +107,8 @@ require_once "conexao.php";
             <a class="botao2" href="pesquisar_user.php">pesquisar_user</a>
 
             <a class="botao2" href="/editardados/editardados.php">Editar seus dados</a>
+
+            <a class="botao2" href='conta/editarconta.php?id=" . $idconta ."' >Editar sua conta</a>
 
             <a class="botao2" href="limparsession.php">Limpar a sessao</a>
         </div>
