@@ -71,35 +71,39 @@ require_once "conexao.php";
 
             <h3>Saldo: <?php
 
-            if (isset($_GET['idconta'])) {
-                $idconta = $_GET['idconta'];
-                $_SESSION['idconta'] = $idconta;
+                        if (isset($_GET['idconta'])) {
+                            $idconta = $_GET['idconta'];
+                            $_SESSION['idconta'] = $idconta;
 
 
-                $sql = "SELECT saldo FROM conta WHERE idconta = ?";
+                            $sql = "SELECT saldo FROM conta WHERE idconta = ?";
 
-                $comando = mysqli_prepare($conexao, $sql);
+                            $comando = mysqli_prepare($conexao, $sql);
 
-                mysqli_stmt_bind_param($comando, "i", $idconta);
+                            mysqli_stmt_bind_param($comando, "i", $idconta);
 
-                mysqli_stmt_execute($comando);
+                            mysqli_stmt_execute($comando);
 
-                $resultado = mysqli_stmt_get_result($comando);
+                            $resultado = mysqli_stmt_get_result($comando);
 
-                $linha = mysqli_fetch_array($resultado);
-                echo "R$" . $linha['saldo'];
-            } else {
-                echo "Selecione uma conta para ver o saldo.";
-            }
-            ?>
+                            $linha = mysqli_fetch_array($resultado);
+                            echo "R$" . $linha['saldo'];
+                        } else {
+                            $idconta = 0;
+                            $_SESSION['idconta'] = $idconta;
+
+                            echo "Selecione uma conta para ver o saldo.";
+                        }
+                        ?>
             </h3> <br><br>
 
             <a class="botao2" href="form_conta.php">Criar Conta</a>
-
-            <a class="botao2" href="fazer_transfer.php">Fazer Pagamento</a>
-
-            <a class="botao2" href="historico/historico.php?id=$idconta">histórico de Transação</a>
-
+            <?php
+            echo "<a class='botao2' href='fazer_transfer.php?id=" . $idconta . "'>Fazer Pagamento</a>";
+            ?>
+            <?php
+            echo "<a class='botao2' href='historico/historico.php?id=" . $idconta . "'>histórico de Transação</a>";
+            ?>
             <a class="botao2" href="pesquisar_user.php">pesquisar_user</a>
 
             <a class="botao2" href="/editardados/editardados.php">Editar seus dados</a>
