@@ -102,9 +102,9 @@ require_once "conexao.php";
             echo "<a class='botao2' href='fazer_transfer.php?id=" . $idconta . "'>Fazer Pagamento</a>";
             ?>
             <?php
-            echo "<a class='botao2' href='historico/historico.php?id=" . $idconta . "'>histórico de Transação</a>";
+            echo "<a class='botao2' href='historico/historico.php?id=" . $idconta . "'>Histórico de Transação</a>";
             ?>
-            <a class="botao2" href="pesquisar_user.php">pesquisar_user</a>
+            <a class="botao2" href="pesquisar_user.php">Pesquisar Usuários</a>
 
             <a class="botao2" href="/editardados/editardados.php">Editar seus dados</a>
 
