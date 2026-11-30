@@ -11,6 +11,8 @@ require_once("../conexao.php");
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Editar Conta</title>
     <link rel="stylesheet" href="../css/cssindex.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ" crossorigin="anonymous">
+    <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-+PW0IDVGGwmpaBQvcXY+W0BcpHpITFB3dSfSoGvDdHtLbrLpSbpGcvtQRM/BJpz+" crossorigin="anonymous"></script>
 </head>
 
 <body>
@@ -45,8 +47,21 @@ require_once("../conexao.php");
                 ?>
 
 
-                    Nome: <input type="text" name="nome" value="<?php echo $nome; ?>"><br><br>
-                    <input type="submit" value="Atualizar">
+                    <div class="login">
+                        <div class="form-field">
+                            <label for="exampleInputEmail1" class="form-label">Nome:</label>
+                            <input name="nome" type="text" class="form-control" id="exampleInputEmail1" aria-describedby="emailHelp" value="<?php echo $nome; ?>">
+                        </div>
+
+
+                        <div class="submit">
+                            <button type="submit" class="btn-solid theme-primary">Enviar</button>
+                        </div>
+                    </div>
+                    <!-- 
+                    Nome: 
+                    <input type="text" name="nome" value="<?php echo $nome; ?>"><br><br>
+                    <input type="submit" value="Atualizar"> -->
         <?php
                 }
             }
