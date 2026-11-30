@@ -41,7 +41,7 @@ require_once "conexao.php";
             <form action="principal.php" method="get">
                 <div class="form-field">
                     <label for="exampleFormControlSelect2" class="form-label">Conta:</label>
-                    <select name="idconta" class="form-control" id="exampleFormControlSelect2">
+                    <select name="idconta" class="form-control" id="exampleFormControlSelect2 ">
                         <?php
 
 
