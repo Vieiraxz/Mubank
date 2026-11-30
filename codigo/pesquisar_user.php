@@ -15,28 +15,27 @@ if (isset($_GET['valor'])) {
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Lista de usuários</title>
-    <style>
-        div {
-            border-style: solid;
-            margin-top: 5px;
-            margin-bottom: 5px;
-            width: 240px;
-        }
-    </style>
+
     <link rel="stylesheet" href="css/cssindex.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ" crossorigin="anonymous">
+    <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-+PW0IDVGGwmpaBQvcXY+W0BcpHpITFB3dSfSoGvDdHtLbrLpSbpGcvtQRM/BJpz+" crossorigin="anonymous"></script>
 </head>
 
 <body>
     <h2>Pesquisa de Usuários</h2>
 
     <form action="pesquisar_user.php">
-        Nome ou apelido: <br>
-        <input type="text" name="valor" value="<?php echo $valor; ?>">
-        <br><br>
-        <input type="submit" value="Pesquisar">
+        <div class="login">
+            <div class="form-field">
+                <label for="exampleInputEmail1" class="form-label">Nome ou email:</label>
+                <input name="valor" type="text" class="form-control" id="exampleInputEmail1" aria-describedby="emailHelp" value="Bruno">
+            </div>
 
-        <br><br>
-        <a href="principal.php">Voltar...</a>
+            <div class="submit">
+                <button type="submit" class="btn-solid theme-primary">Pesquisar</button>
+            </div>
+        </div>
+
     </form>
 
     <?php
@@ -58,10 +57,9 @@ if (isset($_GET['valor'])) {
 
             while ($usuario = mysqli_fetch_array($usuarios)) {
     ?>
-                <div>
+                <div class="pessoa2">
                     <p>Nome: <?php echo $usuario['nome']; ?></p>
                     <p>Email: <?php echo $usuario['email']; ?></p>
-
                 </div>
             <?php
             }
@@ -77,6 +75,8 @@ if (isset($_GET['valor'])) {
     <?php
     }
     ?>
+    <br>
+        <a href="principal.php">Voltar...</a>
 </body>
 
 </html>
