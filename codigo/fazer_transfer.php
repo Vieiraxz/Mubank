@@ -86,8 +86,8 @@ if (isset($_SESSION['idconta'])){
 
 
         <input type="submit" value="Transferir">
-                            </form>
-                            <?php }} ?>
+    </form>
+     <?php }} ?>
 </body>
 
 </html>
