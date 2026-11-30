@@ -1,5 +1,5 @@
 body {
-    background-color: #500071;
+    background-color: #8216ca;
 }
 
 .botao {
@@ -13,7 +13,7 @@ body {
 }
 
 .botao:hover {
-    background-color: #290044;
+    background-color: #8216ca;
     box-shadow: 0 0 10px #290044;
     border-color: #290044;
     color: white;
@@ -32,7 +32,7 @@ body {
 }
 
 .botao2:hover {
-    background-color: #290044;
+    background-color: #8216ca;
     box-shadow: 0 0 10px #290044;
     border-color: #290044;
     color: white;
