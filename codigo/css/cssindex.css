@@ -108,3 +108,29 @@ body {
     justify-content: center;
     padding: 10px
 }
+.table{
+    width: 300px;
+}
+
+tr, td, table{
+    border: solid white 1px;
+}
+.pessoa{
+    border: solid white 1px;
+    color: black;
+    margin: 10px;
+    padding: 5px;
+    background-color: gray;
+    display: inline-block;
+    border-radius: 10px;
+}
+
+.pessoa2{
+    border: solid white 1px;
+    color: white;
+    margin: 10px;
+    padding: 5px;
+    background-color: #341539;
+    display: inline-block;
+    border-radius: 10px;
+}
