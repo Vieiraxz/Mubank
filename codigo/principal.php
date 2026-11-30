@@ -98,7 +98,7 @@ require_once "conexao.php";
 
             <a class="botao2" href="fazer_transfer.php">Fazer Pagamento</a>
 
-            <a class="botao2" href="historico/historico.php">histórico de Transação</a>
+            <a class="botao2" href="historico/historico.php?id=$idconta">histórico de Transação</a>
 
             <a class="botao2" href="pesquisar_user.php">pesquisar_user</a>
 
