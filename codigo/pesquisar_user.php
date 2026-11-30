@@ -28,7 +28,7 @@ if (isset($_GET['valor'])) {
         <div class="login">
             <div class="form-field">
                 <label for="exampleInputEmail1" class="form-label">Nome ou email:</label>
-                <input name="valor" type="text" class="form-control" id="exampleInputEmail1" aria-describedby="emailHelp" value="Bruno">
+                <input name="valor" type="text" class="form-control" id="exampleInputEmail1" aria-describedby="emailHelp" value="<?php echo $valor ?>">
             </div>
 
             <div class="submit">
