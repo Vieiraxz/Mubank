@@ -23,6 +23,7 @@ if (isset($_GET['valor'])) {
             width: 240px;
         }
     </style>
+    <link rel="stylesheet" href="css/cssindex.css">
 </head>
 
 <body>

@@ -14,6 +14,7 @@ if (isset($_GET['valor'])) {
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
+    <link rel="stylesheet" href="./css/cssindex.css">
 </head>
 
 <body>
@@ -88,6 +89,7 @@ if (isset($_SESSION['idconta'])){
         <input type="submit" value="Transferir">
     </form>
      <?php }} ?>
+
 </body>
 
 </html>
